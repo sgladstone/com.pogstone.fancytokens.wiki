@@ -10,15 +10,20 @@ Data Requirements:
   * Each contact in the "spouse of" relationship has an identical last name
   * The female contact has no "individual prefix" filled in, or is filled in as "Mrs."
 
-If the above data requirements are not met, then the token result will be one of the following examples:
-Mr. Michael Kline and Ms. Judith Smith
-Mr. Michael Kline and Ms. Judith Smith-Klein
-Mr. Michael Kline and Mr. Jeff Smith
-Mrs. Judith Smith and Mrs. Hannah Smith
-Dr. Judith Smith and Mr. Micheal Smith
-Dr. Judith Smith and Mr. Micheal Kline
-Dr. Judith Smith and Dr. Micheal Smith
-  
+If the "spouse of" relationship between 2 contacts is active/enabled and neither contact is marked as deceased, YET the above data requirements are not met, then the token result will be one of the following examples:
+
+ * Mr. Michael Kline and Ms. Judith Smith   (no one has a title, different last names)
+ * Ms. Judith Smith and Mr. Michael Kline (no one has a title, different last names)
+ * Mr. Michael Kline and Ms. Judith Smith-Klein (no one has a title, different last names)
+ * Ms. Judith Smith-Klein and Mr. Michael Kline (no one has a title, different last names)
+ * Mr. Michael Kline and Mr. Jeff Smith (no one has a title, different last names)
+ * Mr. Jeff Smith and Mr. Michael Kline (no one has a title, different last names)
+ * Mrs. Judith Smith and Mrs. Hannah Smith (both have a title of "Mrs.", same last name)
+ * Dr. Judith Smith and Mr. Micheal Smith (One person has a title, same last name)
+ * Dr. Judith Smith and Mr. Micheal Kline (One person has a title, different last names)
+ * Dr. Judith Smith and Dr. Micheal Smith (Both people have a title, same last name)
+ * Dr. Micheal Smith and Dr. Judith Smith (Both people have a title, same last name)
+ 
 
 
 
