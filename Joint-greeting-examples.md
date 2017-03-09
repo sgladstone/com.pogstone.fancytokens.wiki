@@ -2,8 +2,9 @@ For the token described as "Formal with first name: Mr. and Mrs. Michael Kline" 
 
 The result of the token "Formal with first name" depends on your CiviCRM data.  Some examples:
 
-Result: Mr. and Mrs. Michael Kline
-Data Requirements: 
+**Result:** Mr. and Mrs. Michael Kline
+
+**Data Requirements:** 
   * The "spouse of" relationship between 2 contacts is active/enabled and neither contact is marked as deceased. 
   * One contact in the 'spouse of' relationship has gender filled in as "Female"
   * The other contact in the 'spouse of' relationship either has no gender filled in, or is filled in as "Male" 
