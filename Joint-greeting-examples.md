@@ -1,4 +1,4 @@
-For the token described as "Formal with first name: Mr. and Mrs. Michael Kline"  which looks like {greetings.joint_formal_firstname} in your template, there is a fair amount of nuance  to what the result will look like. This is because there is a fair amount of nuance in real life etiquette, as described at http://emilypost.com/advice/guide-to-addressing-correspondence/
+For the token described as "Formal with first name: Mr. and Mrs. Michael Kline"  which looks like {greetings.joint_formal_firstname} in a CiviCRM message template, there is a fair amount of nuance  to what the result will look like. This is because there is a fair amount of nuance in real life etiquette, as described at http://emilypost.com/advice/guide-to-addressing-correspondence/
 
 The result of the token "Formal with first name" depends on your CiviCRM data.  Some examples:
 
