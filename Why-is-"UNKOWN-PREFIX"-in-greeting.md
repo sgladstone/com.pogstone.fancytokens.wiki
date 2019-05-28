@@ -4,6 +4,6 @@ This is because the individual contact is missing data.
 
 The individual contact must have "individual prefix" and/or "gender" filled in.
 
-FYI: 
-Older versions of this extension would assume "Mr." in this situation. 
+_FYI: _
+_Older versions of this extension would assume "Mr." in this situation. _
 
