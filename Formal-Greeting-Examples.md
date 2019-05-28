@@ -8,7 +8,7 @@ There is a fair amount of nuance  to what the result will look like. This is bec
 **Data Requirements for individuals to be addressed as a couple** 
   * The "spouse of" relationship between 2 contacts is active/enabled and neither contact is marked as deceased. 
 
-**Data Requirements for individuals (in a couple or not) **
+**Data Requirements for individuals (in a couple or not)**
   * The individual contact has "individual prefix" and/or "gender" filled in.
 
 **Data Requirements for couples to get "Mr. and Mrs. style results** 
