@@ -1,4 +1,4 @@
-This is because the individual contact is missing data for "individual prefix" and "gender".  
+This is because the individual contact is missing data.  
 
 **Data Requirements for individuals (in a couple or single)**
 
