@@ -7,7 +7,7 @@ The result of the token "Formal with first name" depends on your CiviCRM data.  
 **Data Requirements:** 
   * The "spouse of" relationship between 2 contacts is active/enabled and neither contact is marked as deceased. 
   * One contact in the 'spouse of' relationship has gender filled in as "Female"
-  * The other contact in the 'spouse of' relationship either has no gender filled in, or is filled in as "Male" 
+  * The other contact in the 'spouse of' relationship has gender filled in as "Male" 
   * Each contact in the "spouse of" relationship has an identical last name
   * The female contact has no "individual prefix" filled in, or is filled in as "Mrs."
 
