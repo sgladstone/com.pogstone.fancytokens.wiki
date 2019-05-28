@@ -5,5 +5,5 @@ This is because the individual contact is missing data.
 The individual contact must have "individual prefix" and/or "gender" filled in.
 
 _FYI:_
-_Older versions of this extension would assume "Mr." in this situation._
+_Older versions of this extension would assume "Mr." when data was missing._
 
